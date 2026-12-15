@@ -51,7 +51,7 @@ nav.tabs a[aria-selected="true"]{background:var(--sky); color:#04121d; font-weig
 .hero h1,.hero h2{font-size:clamp(24px,2.6vw,36px); line-height:1.35; margin:0 0 18px; font-weight:800; letter-spacing:0}
 .hero h1 em,.hero h2 em{font-style:normal; color:var(--sky)}
 .hero p{margin:0; color:#c9d8e6; font-size:clamp(16px,1.25vw,19px); max-width:60ch}
-.stats{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
+.stats{display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 22px}
 .stat{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 18px; min-width:132px}
 .stat b{display:block; font-size:26px; color:var(--sand); line-height:1.2}
 .stat span{font-size:13px; color:var(--muted)}
@@ -491,22 +491,16 @@ footer .chans{max-width:520px}
 
 <main id="main">
 
-  <div class="wrap hero">
-    <div>
-      <h2>كل حاجة عن الدش والستالايت… <em>وفيديوهاتي كلها</em> في مكان واحد</h2>
-      <p>الصفحة دي بتجمع كل اللي عملته عن الدش والستالايت: شرح بسيط بالعربي من غير كلام معقد، وكل الفيديوهات اللي على قناة «ستالايت بالعربي» على يوتيوب. وتحت هتلاقي قسم للترفيه: ألعاب من صنعي، وحكايات رعب مصرية.</p>
+  <section class="panel" id="panel-sat" role="tabpanel" aria-labelledby="tab-sat">
+    <div class="wrap">
+      <div class="sec-head"><h2>الدش والستالايت</h2><span class="hint">من الطبق لحد الصورة على الشاشة</span></div>
+      <p class="lead">قبل ما تدخل في الفيديوهات، دي الأساسيات في أربع سطور — نفس اللي بشرحه بالتفصيل في فيديو «نظرية الاستقبال».</p>
+
       <div class="stats">
         <div class="stat"><b>18</b><span>فيديو ستالايت</span></div>
         <div class="stat"><b>32</b><span>حكاية على يوتيوب</span></div>
         <div class="stat"><b>2</b><span>لعبة تلعبها هنا</span></div>
       </div>
-    </div>
-  </div>
-
-  <section class="panel" id="panel-sat" role="tabpanel" aria-labelledby="tab-sat">
-    <div class="wrap">
-      <div class="sec-head"><h2>الدش والستالايت</h2><span class="hint">من الطبق لحد الصورة على الشاشة</span></div>
-      <p class="lead">قبل ما تدخل في الفيديوهات، دي الأساسيات في أربع سطور — نفس اللي بشرحه بالتفصيل في فيديو «نظرية الاستقبال».</p>
 
       <div class="basics">
         <div class="bcard"><h3>الطبق</h3><p>بيجمع الإشارة الجاية من قمر صناعي بعيد عننا حوالي 36 ألف كيلومتر.</p></div>
