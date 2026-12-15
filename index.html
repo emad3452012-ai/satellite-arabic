@@ -115,7 +115,9 @@ section.panel{padding:14px 0 60px}
 .contact{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px 32px; display:grid; grid-template-columns:1.4fr .6fr; gap:28px; align-items:center}
 .contact h2{margin:0 0 10px; font-size:24px}
 .contact p{margin:0; color:#c2d2e2}
-.contact .placeholder{border:1px dashed #2f5273; border-radius:14px; padding:18px 20px; color:var(--muted); font-size:14px; text-align:center}
+.contact .mailbtn{display:block; background:var(--sky); color:#04202f; font-weight:700; text-align:center; padding:16px 22px; border-radius:14px; font-size:16px; text-decoration:none}
+.contact .mailbtn:hover{filter:brightness(1.07)}
+.contact .mailnote{margin:10px 0 0; font-size:13px; color:var(--muted); text-align:center}
 
 footer.site{border-top:1px solid var(--line); margin-top:30px; padding:26px 0 40px; color:var(--muted); font-size:14px}
 footer.site .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between}
@@ -517,9 +519,11 @@ footer.site .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; ju
           <h2>تواصل</h2>
           <p>لو عندك سؤال عن الدش أو الستالايت، أو عايز تقول رأيك في لعبة أو حكاية، ابعتلي.</p>
         </div>
-        <!-- CONTACT PLACEHOLDER: يستبدل الصندوق اللي تحت ببيانات التواصل اللي تتحط هنا
-             (رقم واتساب / إيميل / لينك صفحة). متسيبش رقم أو إيميل من غير موافقة صاحبه. -->
-        <div class="placeholder">مكان التواصل هيتحدّد هنا</div>
+        <!-- التواصل: إيميل صاحب القناة بموافقته. مفيش أي بيانات تانية (لا رقم ولا عنوان). -->
+        <div>
+          <a class="mailbtn" href="mailto:emad3452012@gmail.com">ابعتلي على الإيميل</a>
+          <p class="mailnote"><span dir="ltr">emad3452012@gmail.com</span></p>
+        </div>
       </div>
     </div>
   </section>
