@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ستالايت بالعربي — الدش والستالايت ببساطة</title>
+<meta name="description" content="كل حاجة عن الدش والستالايت بالعربي: شرح بسيط وكل الفيديوهات، وقسم ترفيه فيه ألعاب وحكايات رعب مصرية.">
+<meta name="theme-color" content="#0a1622">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1622'/%3E%3Cpath d='M32 40a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z' fill='%2338bdf8'/%3E%3Cpath d='M14 24a22 22 0 0 1 36 0' stroke='%23f5b544' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a1622; --bg2:#0d1d2e; --card:#101f2f; --line:#1d3247;
+  --ink:#e9f0f7; --muted:#9fb2c6; --sky:#38bdf8; --sand:#f5b544;
+  --r:16px; --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:radial-gradient(1200px 600px at 80% -10%,#12283d 0%,var(--bg) 55%) no-repeat,var(--bg);
+  color:var(--ink);
+  font-family:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro",system-ui,sans-serif;
+  font-size:17px; line-height:1.85; -webkit-text-size-adjust:100%;
+}
+a{color:inherit; text-decoration:none}
+img{max-width:100%; display:block}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 28px}
+.skip{position:absolute; right:-9999px}
+.skip:focus{right:12px; top:12px; background:var(--sky); color:#04121d; padding:8px 14px; border-radius:10px; z-index:50}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky; top:0; z-index:30;
+  background:rgba(10,22,34,.86); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex; align-items:center; gap:22px; height:70px}
+.brand{display:flex; align-items:center; gap:11px; font-weight:700; font-size:20px; letter-spacing:0}
+.brand svg{flex:0 0 auto}
+.brand small{display:block; font-size:12px; color:var(--muted); font-weight:400; line-height:1.2}
+nav.tabs{display:flex; gap:6px; margin-inline-start:auto}
+nav.tabs a{
+  padding:9px 18px; border-radius:999px; font-size:15px; color:var(--muted);
+  border:1px solid transparent; white-space:nowrap;
+}
+nav.tabs a:hover{color:var(--ink); border-color:var(--line)}
+nav.tabs a[aria-selected="true"]{background:var(--sky); color:#04121d; font-weight:700; border-color:var(--sky)}
+
+/* ---------- hero ---------- */
+.hero{padding:70px 0 34px; display:grid; grid-template-columns:1.35fr .65fr; gap:48px; align-items:center}
+.hero h1{font-size:clamp(30px,3.4vw,50px); line-height:1.35; margin:0 0 18px; font-weight:800; letter-spacing:0}
+.hero h1 em{font-style:normal; color:var(--sky)}
+.hero p{margin:0; color:#c9d8e6; font-size:clamp(16px,1.25vw,19px); max-width:60ch}
+.stats{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
+.stat{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 18px; min-width:132px}
+.stat b{display:block; font-size:26px; color:var(--sand); line-height:1.2}
+.stat span{font-size:13px; color:var(--muted)}
+.heroart{display:grid; place-items:center}
+.heroart svg{width:100%; max-width:340px; height:auto; opacity:.95}
+
+/* ---------- sections ---------- */
+section.panel{padding:14px 0 60px}
+.sec-head{display:flex; align-items:baseline; gap:14px; margin:44px 0 20px}
+.sec-head h2{font-size:clamp(22px,2vw,30px); margin:0; font-weight:800}
+.sec-head .hint{color:var(--muted); font-size:14px}
+.sec-head::before{content:""; width:6px; height:26px; border-radius:4px; background:var(--sky); align-self:center}
+.sec-head.sand::before{background:var(--sand)}
+.lead{color:#c9d8e6; max-width:78ch; margin:0 0 8px}
+
+/* basics */
+.basics{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:18px 0 8px}
+.bcard{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:18px 20px}
+.bcard h3{margin:0 0 6px; font-size:18px; color:var(--sky)}
+.bcard p{margin:0; font-size:15px; color:#c2d2e2; line-height:1.8}
+.bnote{font-size:14px; color:var(--muted); margin:10px 0 0}
+
+/* video grids */
+.grid-long{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:22px}
+.grid-short{display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:16px}
+.vcard{
+  display:flex; flex-direction:column; gap:10px; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--r); overflow:hidden;
+  transition:transform .16s ease, border-color .16s ease;
+}
+.vcard:hover{transform:translateY(-3px); border-color:#2c4a68}
+.vcard .thumb{position:relative; display:block; background:#08131f; overflow:hidden}
+.grid-long .thumb{aspect-ratio:16/9}
+.grid-short .thumb{aspect-ratio:9/16}
+.vcard img{width:100%; height:100%; object-fit:cover}
+.dur{position:absolute; inset-inline-end:8px; bottom:8px; background:rgba(4,14,24,.86); color:#fff;
+  font-size:12px; padding:2px 7px; border-radius:6px; font-variant-numeric:tabular-nums}
+.vtitle{padding:0 12px 13px; font-size:15px; line-height:1.65; color:#dce8f3}
+.grid-short .vtitle{font-size:13px; line-height:1.55; padding:0 10px 11px}
+
+/* games */
+.games{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:22px}
+.game{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column}
+.game .top{display:flex; align-items:center; gap:14px; padding:18px 20px; background:linear-gradient(135deg,#14283c,#0e1e2e)}
+.game .top svg{flex:0 0 auto}
+.game h3{margin:0; font-size:19px}
+.game .top span{display:block; font-size:13px; color:var(--muted)}
+.game .body{padding:16px 20px 20px; display:flex; flex-direction:column; gap:14px; flex:1}
+.game p{margin:0; font-size:15px; color:#c2d2e2; line-height:1.8}
+.actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:auto}
+.btn{display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border-radius:12px;
+  border:1px solid var(--line); font-size:15px; font-weight:600; background:#122438; color:var(--ink)}
+.btn:hover{border-color:#31567a}
+.btn.primary{background:var(--sky); color:#04121d; border-color:var(--sky)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.soon{opacity:.6; cursor:not-allowed}
+.tag{display:inline-block; font-size:12px; padding:3px 9px; border-radius:999px; background:#1b2f44; color:var(--muted); margin-inline-start:8px; vertical-align:middle}
+.note{font-size:13px; color:var(--muted); margin:14px 0 0}
+
+/* contact */
+.contact{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px 32px; display:grid; grid-template-columns:1.4fr .6fr; gap:28px; align-items:center}
+.contact h2{margin:0 0 10px; font-size:24px}
+.contact p{margin:0; color:#c2d2e2}
+.contact .placeholder{border:1px dashed #2f5273; border-radius:14px; padding:18px 20px; color:var(--muted); font-size:14px; text-align:center}
+
+footer.site{border-top:1px solid var(--line); margin-top:30px; padding:26px 0 40px; color:var(--muted); font-size:14px}
+footer.site .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr; gap:26px; padding-top:44px}
+  .heroart{display:none}
+  .basics{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .bar{height:auto; flex-wrap:wrap; padding:12px 0; gap:10px}
+  nav.tabs{width:100%; margin:0; overflow-x:auto; padding-bottom:2px}
+  nav.tabs a{padding:8px 14px; font-size:14px}
+  .hero{padding:30px 0 18px}
+  .grid-long{grid-template-columns:1fr}
+  .grid-short{grid-template-columns:repeat(3,1fr); gap:10px}
+  .grid-short .vtitle{font-size:12px}
+  .basics{grid-template-columns:1fr}
+  .games{grid-template-columns:1fr}
+  .contact{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطى للمحتوى</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#main" aria-label="ستالايت بالعربي — الصفحة الرئيسية">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0d2133"/>
+        <path d="M32 41a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" fill="#38bdf8"/>
+        <path d="M13 25a22 22 0 0 1 38 0" stroke="#f5b544" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M20 46h24" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </svg>
+      <span>ستالايت بالعربي<small>الدش والستالايت ببساطة</small></span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="أقسام الصفحة">
+      <a href="#sat" role="tab" aria-selected="true" aria-controls="panel-sat" data-tab="sat">الدش والستالايت</a>
+      <a href="#ent" role="tab" aria-selected="false" aria-controls="panel-ent" data-tab="ent">الترفيه</a>
+      <a href="#contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab="contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="wrap hero">
+    <div>
+      <h1>كل حاجة عن الدش والستالايت… <em>وفيديوهاتي كلها</em> في مكان واحد</h1>
+      <p>الصفحة دي بتجمع كل اللي عملته عن الدش والستالايت: شرح بسيط بالعربي من غير كلام معقد، وكل الفيديوهات اللي على قناة «ستالايت بالعربي» على يوتيوب. وتحت هتلاقي قسم للترفيه: ألعاب من صنعي، وحكايات رعب مصرية.</p>
+      <div class="stats">
+        <div class="stat"><b>18</b><span>فيديو ستالايت</span></div>
+        <div class="stat"><b>32</b><span>حكاية على يوتيوب</span></div>
+        <div class="stat"><b>2</b><span>لعبة تلعبها هنا</span></div>
+      </div>
+    </div>
+    <div class="heroart" aria-hidden="true">
+      <svg viewBox="0 0 300 240" role="presentation">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#f5b544" stop-opacity=".7"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="150" cy="196" rx="86" ry="12" fill="#0d2133"/>
+        <path d="M150 120v70" stroke="#2c4a68" stroke-width="6" stroke-linecap="round"/>
+        <ellipse cx="150" cy="105" rx="86" ry="42" fill="none" stroke="url(#g1)" stroke-width="7" transform="rotate(-18 150 105)"/>
+        <circle cx="150" cy="105" r="13" fill="#38bdf8"/>
+        <path d="M196 74c22-20 44-30 66-34" stroke="#f5b544" stroke-width="3" fill="none" stroke-dasharray="6 7" opacity=".8"/>
+        <circle cx="266" cy="38" r="7" fill="#f5b544"/>
+      </svg>
+    </div>
+  </div>
+
+  <section class="panel" id="panel-sat" role="tabpanel" aria-labelledby="tab-sat">
+    <div class="wrap">
+      <div class="sec-head"><h2>الدش والستالايت</h2><span class="hint">من الطبق لحد الصورة على الشاشة</span></div>
+      <p class="lead">قبل ما تدخل في الفيديوهات، دي الأساسيات في أربع سطور — نفس اللي بشرحه بالتفصيل في فيديو «نظرية الاستقبال».</p>
+
+      <div class="basics">
+        <div class="bcard"><h3>الطبق</h3><p>بيجمع الإشارة الجاية من قمر صناعي بعيد عننا حوالي 36 ألف كيلومتر.</p></div>
+        <div class="bcard"><h3>العدسة</h3><p>بتنضّف الإشارة اللي وصلت وتكبّرها قبل ما تنزل في السلك.</p></div>
+        <div class="bcard"><h3>السلك</h3><p>بينزّل الإشارة من الطبق للريسيفر. لو بايظ، تعب الإشارة كلها معاه.</p></div>
+        <div class="bcard"><h3>الريسيفر</h3><p>بيفك شفرة الإشارة ويطلّعها صورة على الشاشة.</p></div>
+      </div>
+      <p class="bnote">لو الإشارة بتقطع أو الصورة بتفصل، ابدأ من الفيديوهات اللي تحت — كل واحد فيها مشكلة من مشاكل البيت.</p>
+
+      <div class="sec-head"><h2>فيديوهات طويلة</h2><span class="hint">3 فيديو</span></div>
+      <div class="grid-long">
+        <a class="vcard" href="https://www.youtube.com/watch?v=CfLKY-YHyBI" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/CfLKY-YHyBI/hqdefault.jpg" alt="صورة من فيديو: ليه النايل سات غرب والعرب سات شرق؟" loading="lazy" width="480" height="360"><span class="dur">5:09</span></span>
+          <span class="vtitle">ليه النايل سات غرب والعرب سات شرق؟</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=Ki4Y2zK-CoQ" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/Ki4Y2zK-CoQ/hqdefault.jpg" alt="صورة من فيديو: ازاي الطبق بيجيب القنوات من الفضاء؟ نظرية الاستقبال بالعربي ببساطة" loading="lazy" width="480" height="360"><span class="dur">5:59</span></span>
+          <span class="vtitle">ازاي الطبق بيجيب القنوات من الفضاء؟ نظرية الاستقبال بالعربي ببساطة</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=hWyp5emFhh0" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/hWyp5emFhh0/hqdefault.jpg" alt="صورة من فيديو: عايز تعرف ايه هى ال 6 غلطات اللى بتبوظ الدش بتاعك - من غير ما تجيب فني؟" loading="lazy" width="480" height="360"><span class="dur">3:18</span></span>
+          <span class="vtitle">عايز تعرف ايه هى ال 6 غلطات اللى بتبوظ الدش بتاعك - من غير ما تجيب فني؟</span>
+        </a>
+      </div>
+
+      <div class="sec-head"><h2>شورتس</h2><span class="hint">15 شورت — مشكلة واحدة وحلّها في دقيقة</span></div>
+      <div class="grid-short">
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/oJI7g9M81e0" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/oJI7g9M81e0/oardefault.jpg" alt="صورة من فيديو: ليه العدسة بتبوظ من الشمس؟ وازاي تحافظ عليها" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه العدسة بتبوظ من الشمس؟ وازاي تحافظ عليها</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/F0eQ9MOKyKo" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/F0eQ9MOKyKo/oardefault.jpg" alt="صورة من فيديو: ليه الطبق الكبير أحسن من الصغير؟ وإمتى الصغير يكسب؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الطبق الكبير أحسن من الصغير؟ وإمتى الصغير يكسب؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/NGbX2uTxA74" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/NGbX2uTxA74/oardefault.jpg" alt="صورة من فيديو: ليه الصورة بتقطع في الماتش بس؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الصورة بتقطع في الماتش بس؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/nhpYfPCgypw" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/nhpYfPCgypw/oardefault.jpg" alt="صورة من فيديو: ليه القنوات بتختفي لوحدها؟ وترجعها في ثواني" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه القنوات بتختفي لوحدها؟ وترجعها في ثواني</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/jK49GcCwwoE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/jK49GcCwwoE/hqdefault.jpg" alt="صورة من فيديو: ليه الريسيفر بيهنج؟ وتصلحه في دقيقة" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الريسيفر بيهنج؟ وتصلحه في دقيقة</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/WbJGraSZmLI" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/WbJGraSZmLI/hqdefault.jpg" alt="صورة من فيديو: ازاي تعرف السلك بايظ؟ من غير ما تغيره" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ازاي تعرف السلك بايظ؟ من غير ما تغيره</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/_rSaAwPvVAk" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/_rSaAwPvVAk/hqdefault.jpg" alt="صورة من فيديو: إيه قطر الطبق المناسب؟ 70 ولا 85 ولا 100؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">إيه قطر الطبق المناسب؟ 70 ولا 85 ولا 100؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/DvTXr4HUwpE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/DvTXr4HUwpE/oardefault.jpg" alt="صورة من فيديو: ليه ميل العدسة بيبوظ الإشارة؟ ازاي تظبطها 45 درجة؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه ميل العدسة بيبوظ الإشارة؟ ازاي تظبطها 45 درجة؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/Hszqo79QNNY" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/Hszqo79QNNY/hqdefault.jpg" alt="صورة من فيديو: ازاي تظبط الطبق من غير جهاز؟ اقف على قناة المجد" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ازاي تظبط الطبق من غير جهاز؟ اقف على قناة المجد</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/IhUl-UwQ4Ts" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/IhUl-UwQ4Ts/hqdefault.jpg" alt="صورة من فيديو: ازاي تعرف التردد الضعيف؟ الإشارة 90% والقناة بتقطع - الفرق بين الإشارة والجودة" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ازاي تعرف التردد الضعيف؟ الإشارة 90% والقناة بتقطع - الفرق بين الإشارة والجودة</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/7OttPKmJTHs" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/7OttPKmJTHs/hqdefault.jpg" alt="صورة من فيديو: ليه قنوات شغالة وقنوات لأ؟ والطبق واحد - 3 أسباب" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه قنوات شغالة وقنوات لأ؟ والطبق واحد - 3 أسباب</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/Yi9tjwD4kYI" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/Yi9tjwD4kYI/oardefault.jpg" alt="صورة من فيديو: ليه الإشارة بتقطع في المطر؟ مع إنها كانت 90% - 3 أسباب" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الإشارة بتقطع في المطر؟ مع إنها كانت 90% - 3 أسباب</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/T1akOlX-Hy0" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/T1akOlX-Hy0/hqdefault.jpg" alt="صورة من فيديو: ازاى تعرف أحسن LNB في السوق؟ الرخيص ولا الغالي؟ ايه الفرق الحقيقي" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ازاى تعرف أحسن LNB في السوق؟ الرخيص ولا الغالي؟ ايه الفرق الحقيقي</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/nbZryRNa6jA" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/nbZryRNa6jA/hqdefault.jpg" alt="صورة من فيديو: ازاي تعرف الـ LNB بايظ ولا سليم؟ متشتريش واحد جديد قبل ما تشوف ده" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ازاي تعرف الـ LNB بايظ ولا سليم؟ متشتريش واحد جديد قبل ما تشوف ده</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/wOaRgdgMGdw" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/wOaRgdgMGdw/hqdefault.jpg" alt="صورة من فيديو: ليه الإشارة بتقطع؟ 3 أسباب محدش بيقولك عليهم" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الإشارة بتقطع؟ 3 أسباب محدش بيقولك عليهم</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-ent" role="tabpanel" aria-labelledby="tab-ent">
+    <div class="wrap">
+      <div class="sec-head sand"><h2>الترفيه</h2><span class="hint">ألعاب من صنعي، وحكايات رعب مصرية</span></div>
+
+      <div class="sec-head sand"><h2>الألعاب</h2><span class="hint">بتلعبها هنا على طول</span></div>
+      <div class="games">
+
+        <article class="game">
+          <div class="top">
+            <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="18" width="26" height="18" rx="5" fill="#38bdf8" opacity=".9"/>
+              <rect x="8" y="12" width="10" height="8" rx="2" fill="#38bdf8" opacity=".6"/>
+              <circle cx="12" cy="34" r="4" fill="#0a1622"/><circle cx="22" cy="34" r="4" fill="#0a1622"/>
+              <path d="M30 26h12M36 22l6 4-6 4" stroke="#f5b544" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div><h3>قطار الوادي</h3><span>محاكي قيادة</span></div>
+          </div>
+          <div class="body">
+            <p>اسحب ذراع السرعة وافرمّل عند الإشارات عشان توقف في خمس محطات على خط الوادي. اللعبة كاملة في ملف واحد، بتفتح في أي متصفح وبتشتغل من غير نت.</p>
+            <div class="actions">
+              <a class="btn primary" href="valley-train.html" target="_blank" rel="noopener">العب دلوقتي</a>
+              <a class="btn" href="valley-train.html" download="valley-train-ar-en.html">حمّل اللعبة (2 ميجا)</a>
+            </div>
+            <p class="note">التحميل ملف HTML واحد: افتحه في أي متصفح على الموبايل أو الكمبيوتر، من غير إنترنت.</p>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="top">
+            <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="18" fill="none" stroke="#f5b544" stroke-width="4"/>
+              <circle cx="24" cy="24" r="9" fill="#38bdf8" opacity=".85"/>
+              <circle cx="24" cy="10" r="4" fill="#f5b544"/>
+              <circle cx="36" cy="30" r="4" fill="#69a478"/>
+            </svg>
+            <div><h3>زومة أبو الهول</h3><span>لعبة رخام</span></div>
+          </div>
+          <div class="body">
+            <p>لعبة زوما مصرية: رخام وألوان وأبو الهول، بمراحل بتصعب شويّة شويّة. بتلعبها في المتصفح على الموبايل أو الكمبيوتر.</p>
+            <div class="actions">
+              <a class="btn primary" href="zuma.html" target="_blank" rel="noopener">العب دلوقتي</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="top">
+            <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="18" cy="28" r="12" fill="none" stroke="#38bdf8" stroke-width="4"/>
+              <path d="M26 20 40 10M34 16l6 2" stroke="#f5b544" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="14" cy="26" r="2.5" fill="#38bdf8"/>
+            </svg>
+            <div><h3>شلبى وسنية</h3><span>مطاردة <span class="tag">قريبًا</span></span></div>
+          </div>
+          <div class="body">
+            <p>الفأر بيلمّ الجبنة ويهرب من القط في المطبخ. اللعبة دي لسه ملفاتها مش جاهزة عندي، فمش هحطّلك لينك مش شغال.</p>
+            <div class="actions"><span class="btn soon" aria-disabled="true">لسه مش مرفوعة هنا</span></div>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="top">
+            <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 8c6 8 10 12 10 18a10 10 0 0 1-20 0c0-6 4-10 10-18Z" fill="none" stroke="#38bdf8" stroke-width="4"/>
+              <circle cx="24" cy="28" r="3.5" fill="#f5b544"/>
+            </svg>
+            <div><h3>لؤلؤة الصيد</h3><span>صيد سمك <span class="tag">قريبًا</span></span></div>
+          </div>
+          <div class="body">
+            <p>ارمي السنارة، استنى العضّة، واسحب بسرعة. نفس الحكاية: ملف اللعبة لسه مش عندي، وهتتحط هنا أول ما يبقى جاهز.</p>
+            <div class="actions"><span class="btn soon" aria-disabled="true">لسه مش مرفوعة هنا</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="sec-head sand"><h2>الحكايات</h2><span class="hint">قناة «حكايات ما وراء الحكاية»</span></div>
+      <p class="lead">قصص رعب مصرية من الريف والمدينة، بصوت وصور. كل حلقة تحت هنا، وكل اللي نزل على القناة من شورتس كمان.</p>
+
+      <div class="sec-head sand"><h2>حكايات كاملة</h2><span class="hint">7 حلقة</span></div>
+      <div class="grid-long">
+        <a class="vcard" href="https://www.youtube.com/watch?v=T5vnZ1IawHE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/T5vnZ1IawHE/hqdefault.jpg" alt="صورة من فيديو: إيه الحاجة الغريبة اللي كانت في الجمعية الخيرية؟ | قصة حقيقية | الجزء الأول" loading="lazy" width="480" height="360"><span class="dur">13:17</span></span>
+          <span class="vtitle">إيه الحاجة الغريبة اللي كانت في الجمعية الخيرية؟ | قصة حقيقية | الجزء الأول</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=6BcxStSuTb0" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/6BcxStSuTb0/hqdefault.jpg" alt="صورة من فيديو: إيه حكاية لعنة الأساسات؟ | قصة رعب مصرية" loading="lazy" width="480" height="360"><span class="dur">9:42</span></span>
+          <span class="vtitle">إيه حكاية لعنة الأساسات؟ | قصة رعب مصرية</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=8AD0xuO-PWE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/8AD0xuO-PWE/hqdefault.jpg" alt="صورة من فيديو: عهد الممر المظلم | قصة رعب مصرية" loading="lazy" width="480" height="360"><span class="dur">15:47</span></span>
+          <span class="vtitle">عهد الممر المظلم | قصة رعب مصرية</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=TKRpjcndx4I" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/TKRpjcndx4I/hqdefault.jpg" alt="صورة من فيديو: لعنة العم منصور | قصة رعب مصرية" loading="lazy" width="480" height="360"><span class="dur">7:43</span></span>
+          <span class="vtitle">لعنة العم منصور | قصة رعب مصرية</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=PcypCkPHwgo" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/PcypCkPHwgo/hqdefault.jpg" alt="صورة من فيديو: ليه القرين رجع ينتقم؟ - حكايات ما وراء الحكاية" loading="lazy" width="480" height="360"><span class="dur">59:06</span></span>
+          <span class="vtitle">ليه القرين رجع ينتقم؟ - حكايات ما وراء الحكاية</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=dojS-dPgNCc" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/dojS-dPgNCc/hqdefault.jpg" alt="صورة من فيديو: مين كان عفريت الملاهي اللي بيظهر بالليل؟ - حكايات ما وراء الحكاية" loading="lazy" width="480" height="360"><span class="dur">10:09</span></span>
+          <span class="vtitle">مين كان عفريت الملاهي اللي بيظهر بالليل؟ - حكايات ما وراء الحكاية</span>
+        </a>
+        <a class="vcard" href="https://www.youtube.com/watch?v=FIwl0QZsO3I" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/FIwl0QZsO3I/hqdefault.jpg" alt="صورة من فيديو: الساقية القديمة والاختفاء | حكاية رعب ريفية مصرية" loading="lazy" width="480" height="360"><span class="dur">5:04</span></span>
+          <span class="vtitle">الساقية القديمة والاختفاء | حكاية رعب ريفية مصرية</span>
+        </a>
+      </div>
+
+      <div class="sec-head sand"><h2>شورتس الحكايات</h2><span class="hint">25 شورت</span></div>
+      <div class="grid-short">
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/KyJkVeC-xeA" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/KyJkVeC-xeA/oardefault.jpg" alt="صورة من فيديو: النداهة ٧ — إيه اللي قاله الجد قبل ما خالد ينزل الترعة؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">النداهة ٧ — إيه اللي قاله الجد قبل ما خالد ينزل الترعة؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/R48eHcg-hIg" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/R48eHcg-hIg/oardefault.jpg" alt="صورة من فيديو: ليه خالد ساكت على الغدا… واللي في الترعة لسه بتراقبه؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه خالد ساكت على الغدا… واللي في الترعة لسه بتراقبه؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/y_-Xa8NvLQE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/y_-Xa8NvLQE/oardefault.jpg" alt="صورة من فيديو: «كل صباح يلاقوا واحد طافي في الترعة»… والجد عارف السبب" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">«كل صباح يلاقوا واحد طافي في الترعة»… والجد عارف السبب</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/DuVCrwoNHzU" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/DuVCrwoNHzU/oardefault.jpg" alt="صورة من فيديو: قال لجده &quot;إيه الخرافات دي&quot;… فوراه الحقيقة" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">قال لجده &quot;إيه الخرافات دي&quot;… فوراه الحقيقة</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/r7rCOVNCCo8" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/r7rCOVNCCo8/hqdefault.jpg" alt="صورة من فيديو: جده قاله دي النداهة… لو شافتك لوحدك هتاخدك" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">جده قاله دي النداهة… لو شافتك لوحدك هتاخدك</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/oZbtp6_81yE" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/oZbtp6_81yE/hqdefault.jpg" alt="صورة من فيديو: البنت اللي في الترعة محدش شافها غيره" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">البنت اللي في الترعة محدش شافها غيره</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/SDNTEkwe7LY" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/SDNTEkwe7LY/oardefault.jpg" alt="صورة من فيديو: ليه النور بيطفي ويشتغل والباب اتقفل علينا؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه النور بيطفي ويشتغل والباب اتقفل علينا؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/xHOUTPdqwM8" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/xHOUTPdqwM8/oardefault.jpg" alt="صورة من فيديو: ليه الأكرة بتتحرك لوحدها في الأوضة المقفولة؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الأكرة بتتحرك لوحدها في الأوضة المقفولة؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/tGLNF8Rf-eU" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/tGLNF8Rf-eU/hqdefault.jpg" alt="صورة من فيديو: مين اللي خطواته بتسمع في الطرقة؟ والجمعية اللي فوق القبور" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين اللي خطواته بتسمع في الطرقة؟ والجمعية اللي فوق القبور</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/5VnnG9adjWk" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/5VnnG9adjWk/oardefault.jpg" alt="صورة من فيديو: ليه الجمعية دي اتبنت على قبور؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الجمعية دي اتبنت على قبور؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/6ryjdWQKL2s" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/6ryjdWQKL2s/hqdefault.jpg" alt="صورة من فيديو: مين قفل الباب علينا من جوه؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين قفل الباب علينا من جوه؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/pG94bIV_Vr4" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/pG94bIV_Vr4/oardefault.jpg" alt="صورة من فيديو: مين اللي بيتكلم جوه الأوضة المقفولة؟ | قصة حقيقية #shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين اللي بيتكلم جوه الأوضة المقفولة؟ | قصة حقيقية #shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/FxQOLaFWXdY" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/FxQOLaFWXdY/oardefault.jpg" alt="صورة من فيديو: إيه اللي بيحصل في حكايات ما وراء الحكاية؟ | قصص رعب مصرية" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">إيه اللي بيحصل في حكايات ما وراء الحكاية؟ | قصص رعب مصرية</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/Ez5lmVPnW5k" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/Ez5lmVPnW5k/hqdefault.jpg" alt="صورة من فيديو: إيه اللي حصل بعد لعنة الأساسات؟ (٢) | قصة رعب مصرية #shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">إيه اللي حصل بعد لعنة الأساسات؟ (٢) | قصة رعب مصرية #shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/lf4ZStqgr9o" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/lf4ZStqgr9o/oardefault.jpg" alt="صورة من فيديو: ليه عددهم بيزيد كل ليلة في الجمعية اللي على قبور؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه عددهم بيزيد كل ليلة في الجمعية اللي على قبور؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/y6Ond3ZOWC8" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/y6Ond3ZOWC8/hqdefault.jpg" alt="صورة من فيديو: القرين رجع ينتقم... ومحدش عرف يوقفه" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">القرين رجع ينتقم... ومحدش عرف يوقفه</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/VKmZkvsQa04" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/VKmZkvsQa04/hqdefault.jpg" alt="صورة من فيديو: ليه المراية مابتكدبش؟ | لعنة العم منصور #shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه المراية مابتكدبش؟ | لعنة العم منصور #shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/xGR4SalpWFQ" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/xGR4SalpWFQ/hqdefault.jpg" alt="صورة من فيديو: ليه سمعت صوت جوزها المتوفي بينادي اسمها؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه سمعت صوت جوزها المتوفي بينادي اسمها؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/A_j4s4NYQW4" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/A_j4s4NYQW4/hqdefault.jpg" alt="صورة من فيديو: ليه العين بتشوفه والكاميرات لأ؟ | لعنة العم منصور #shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه العين بتشوفه والكاميرات لأ؟ | لعنة العم منصور #shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/z1VEaXndeCo" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/z1VEaXndeCo/hqdefault.jpg" alt="صورة من فيديو: ليه سمعت صوت جوزها المتوفي بعد سنة؟" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه سمعت صوت جوزها المتوفي بعد سنة؟</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/7hqTQytIn9k" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/7hqTQytIn9k/oardefault.jpg" alt="صورة من فيديو: مين بوشلانة اللي الكل بيخاف منه؟ - انتقام قرين" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين بوشلانة اللي الكل بيخاف منه؟ - انتقام قرين</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/FkZi31miSQQ" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/FkZi31miSQQ/oardefault.jpg" alt="صورة من فيديو: مين ملك الجان اللي قعد على عرشه؟ - انتقام قرين" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين ملك الجان اللي قعد على عرشه؟ - انتقام قرين</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/fdhotjU6DVQ" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/fdhotjU6DVQ/hqdefault.jpg" alt="صورة من فيديو: إيه اللي ظهر لما الكيان بان على حقيقته؟ | عفريت الملاهي #Shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">إيه اللي ظهر لما الكيان بان على حقيقته؟ | عفريت الملاهي #Shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/q3mnPeLBS9c" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/q3mnPeLBS9c/hqdefault.jpg" alt="صورة من فيديو: ليه الكهربا بتفصل لوحدها في الملاهي؟ | عفريت الملاهي #Shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">ليه الكهربا بتفصل لوحدها في الملاهي؟ | عفريت الملاهي #Shorts</span>
+        </a>
+        <a class="vcard vcard--short" href="https://www.youtube.com/shorts/BGfvLX6QboM" target="_blank" rel="noopener">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/BGfvLX6QboM/hqdefault.jpg" alt="صورة من فيديو: مين اللي مسك إيدها في الملاهي؟ | عفريت الملاهي #Shorts" loading="lazy" width="480" height="360"></span>
+          <span class="vtitle">مين اللي مسك إيدها في الملاهي؟ | عفريت الملاهي #Shorts</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="panel-contact" role="tabpanel" aria-labelledby="tab-contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>تواصل</h2>
+          <p>لو عندك سؤال عن الدش أو الستالايت، أو عايز تقول رأيك في لعبة أو حكاية، ابعتلي.</p>
+        </div>
+        <!-- CONTACT PLACEHOLDER: يستبدل الصندوق اللي تحت ببيانات التواصل اللي تتحط هنا
+             (رقم واتساب / إيميل / لينك صفحة). متسيبش رقم أو إيميل من غير موافقة صاحبه. -->
+        <div class="placeholder">مكان التواصل هيتحدّد هنا</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>ستالايت بالعربي — الدش والستالايت ببساطة</span>
+    <span>كل الفيديوهات على يوتيوب، والألعاب بتشتغل هنا في المتصفح</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('nav.tabs a'));
+  var panels = {
+    sat: document.getElementById('panel-sat'),
+    ent: document.getElementById('panel-ent'),
+    contact: document.getElementById('panel-contact')
+  };
+  var keys = ['sat', 'ent', 'contact'];
+
+  function show(key, scroll) {
+    if (!panels[key]) return;
+    keys.forEach(function (k) {
+      var on = k === key;
+      panels[k].hidden = !on;
+      var tab = tabs.filter(function (t) { return t.dataset.tab === k; })[0];
+      if (tab) tab.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (scroll) {
+      var y = panels[key].getBoundingClientRect().top + window.pageYOffset - 78;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    }
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function (e) {
+      e.preventDefault();
+      var key = tab.dataset.tab;
+      if (history.replaceState) history.replaceState(null, '', '#' + key);
+      show(key, true);
+    });
+  });
+
+  var start = (location.hash || '').replace('#', '');
+  show(panels[start] ? start : 'sat', false);
+  window.addEventListener('hashchange', function () {
+    var k = location.hash.replace('#', '');
+    show(panels[k] ? k : 'sat', false);
+  });
+})();
+</script>
+</body>
+              </html>
