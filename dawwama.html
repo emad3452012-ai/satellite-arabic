@@ -32,10 +32,10 @@ header.top{position:sticky; top:0; z-index:20; background:rgba(10,22,34,.9); bac
 .prog i{display:block; height:100%; width:0%; background:var(--sky); transition:width .1s linear}
 
 /* ---------- gate ---------- */
-.gate{max-width:760px; margin:0 auto; padding:44px 22px 80px}
-.coverwrap{display:flex; justify-content:center; margin:0 0 30px}
+.gate{max-width:920px; margin:0 auto; padding:46px 22px 80px; display:grid; grid-template-columns:300px 1fr; gap:36px; align-items:start}
+.coverwrap{display:flex; justify-content:center; margin:0}
 .cover{
-  width:min(320px,74vw); height:auto; display:block; border-radius:8px;
+  width:100%; max-width:300px; height:auto; display:block; border-radius:8px;
   box-shadow:0 26px 60px rgba(0,0,0,.62), 0 0 0 1px rgba(201,150,63,.35), 0 2px 10px rgba(0,0,0,.5);
 }
 .gatecard{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:34px 30px; text-align:center}
@@ -74,9 +74,9 @@ article{max-width:1100px; margin:0 auto; padding:34px 22px 60px}
   body{font-size:16px}
   .bar2{padding:10px 16px; gap:10px}
   .bar2 .meta{width:100%; margin:0; order:3}
-  .gate{padding:24px 16px 60px}
-  .coverwrap{margin:0 0 22px}
-  .cover{width:min(250px,68vw)}
+  .gate{grid-template-columns:1fr; gap:22px; padding:24px 16px 60px}
+  .coverwrap{margin:0}
+  .cover{width:min(232px,62vw)}
   .gatecard{padding:26px 18px}
   .adults{padding:16px 16px}
   article{padding:24px 16px 50px}
