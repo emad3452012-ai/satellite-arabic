@@ -92,6 +92,17 @@ section.panel{padding:14px 0 60px}
 .vtitle{padding:0 12px 13px; font-size:15px; line-height:1.65; color:#dce8f3}
 .grid-short .vtitle{font-size:13px; line-height:1.55; padding:0 10px 11px}
 
+/* story reading card */
+.readcard{display:flex; gap:22px; align-items:center; background:linear-gradient(160deg,#14283c,#101f2f); border:1px solid #2a4763; border-radius:18px; padding:20px 22px; margin:16px 0 26px; transition:transform .16s ease, border-color .16s ease}
+.readcover{width:116px; height:auto; border-radius:7px; flex:0 0 auto; box-shadow:0 12px 26px rgba(0,0,0,.55), 0 0 0 1px rgba(201,150,63,.3)}
+.readbody{display:block; flex:1 1 auto; min-width:0}
+.readcard:hover{transform:translateY(-3px); border-color:#3d6a92; text-decoration:none}
+.readtag{display:inline-block; background:rgba(56,189,248,.14); color:var(--sky); font-size:12px; padding:3px 10px; border-radius:999px; margin-bottom:10px}
+.readtitle{display:block; font-size:24px; font-weight:800; color:var(--ink); margin-bottom:6px}
+.readdesc{display:block; color:#c2d2e2; font-size:15px; line-height:1.8}
+.readmeta{display:block; color:var(--muted); font-size:13px; margin-top:8px}
+.readgo{display:inline-block; margin-top:14px; color:var(--sky); font-weight:700; font-size:15px}
+
 /* games */
 .games{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:22px}
 .game{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column}
@@ -140,6 +151,10 @@ footer.site .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; ju
   .grid-short .vtitle{font-size:12px}
   .basics{grid-template-columns:1fr}
   .games{grid-template-columns:1fr}
+  .readcard{gap:14px; padding:16px}
+  .readcover{width:88px}
+  .readtitle{font-size:20px}
+  .readdesc{font-size:14px}
   .stats{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
   .stat{min-width:0; padding:10px 6px; text-align:center}
   .stat b{font-size:20px}
@@ -373,6 +388,17 @@ footer.site .wrap{display:flex; flex-wrap:wrap; gap:14px; align-items:center; ju
 
       <div class="sec-head sand"><h2>الحكايات</h2><span class="hint">قناة «حكايات ما وراء الحكاية»</span></div>
       <p class="lead">قصص رعب مصرية من الريف والمدينة، بصوت وصور. كل حلقة تحت هنا، وكل اللي نزل على القناة من شورتس كمان.</p>
+
+      <a class="readcard" href="dawwama.html">
+        <img class="readcover" src="cover.svg" alt="غلاف قصة الدوامة" width="800" height="1200" loading="lazy">
+        <span class="readbody">
+          <span class="readtag">قصة للقراءة</span>
+          <span class="readtitle">الدوامة</span>
+          <span class="readdesc">قصة مصرية كاملة للقراءة بس، من غير فيديو — من أول مشهد لآخر سطر.</span>
+          <span class="readmeta">حوالي 10,829 كلمة · قراءة في ساعة وربع · للقرّاء الكبار</span>
+          <span class="readgo">افتح القصة ←</span>
+        </span>
+      </a>
 
       <div class="sec-head sand"><h2>حكايات كاملة</h2><span class="hint">7 حلقة</span></div>
       <div class="grid-long">
