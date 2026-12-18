@@ -486,6 +486,7 @@ footer .chans{max-width:520px}
     <nav class="tabs" role="tablist" aria-label="أقسام الصفحة">
       <a href="#sat" role="tab" aria-selected="true" aria-controls="panel-sat" data-tab="sat">الدش والستالايت</a>
       <a href="#ent" role="tab" aria-selected="false" aria-controls="panel-ent" data-tab="ent">الترفيه</a>
+      <a href="images-ai.html">صور AI</a>
       <a href="#contact" role="tab" aria-selected="false" aria-controls="panel-contact" data-tab="contact">تواصل</a>
     </nav>
   </div>
@@ -737,7 +738,7 @@ footer .chans{max-width:520px}
 
 <script>
 (function () {
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('nav.tabs a'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('nav.tabs a[data-tab]'));
   var panels = {
     sat: document.getElementById('panel-sat'),
     ent: document.getElementById('panel-ent'),

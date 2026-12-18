@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صور AI — ستالايت بالعربي</title>
+<meta name="description" content="صور AI على ستالايت بالعربي: صور معمولة بالذكاء الاصطناعي، كل صورة بعنوانها وسطر صغير تحتها.">
+<meta name="theme-color" content="#0a1622">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1622'/%3E%3Cpath d='M32 40a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z' fill='%2338bdf8'/%3E%3Cpath d='M14 24a22 22 0 0 1 36 0' stroke='%23f5b544' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a1622; --bg2:#0d1d2e; --card:#101f2f; --line:#1d3247;
+  --ink:#e9f0f7; --muted:#9fb2c6; --sky:#38bdf8; --sand:#f5b544;
+  --r:16px; --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:radial-gradient(1200px 600px at 80% -10%,#12283d 0%,var(--bg) 55%) no-repeat,var(--bg);
+  color:var(--ink);
+  font-family:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro",system-ui,sans-serif;
+  font-size:17px; line-height:1.85; -webkit-text-size-adjust:100%;
+}
+a{color:inherit; text-decoration:none}
+img{max-width:100%; display:block}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 28px}
+.skip{position:absolute; right:-9999px}
+.skip:focus{right:12px; top:12px; background:var(--sky); color:#04121d; padding:8px 14px; border-radius:10px; z-index:50}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky; top:0; z-index:30;
+  background:rgba(10,22,34,.86); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex; align-items:center; gap:22px; height:70px}
+.brand{display:flex; align-items:center; gap:11px; font-weight:700; font-size:20px; letter-spacing:0}
+.brand svg{flex:0 0 auto}
+.brand small{display:block; font-size:12px; color:var(--muted); font-weight:400; line-height:1.2}
+nav.tabs{display:flex; gap:6px; margin-inline-start:auto}
+nav.tabs a{
+  padding:9px 18px; border-radius:999px; font-size:15px; color:var(--muted);
+  border:1px solid transparent; white-space:nowrap;
+}
+nav.tabs a:hover{color:var(--ink); border-color:var(--line)}
+nav.tabs a[aria-selected="true"]{background:var(--sky); color:#04121d; font-weight:700; border-color:var(--sky)}
+
+/* ---------- hero ---------- */
+.hero{padding:46px 0 30px; display:grid; grid-template-columns:1fr; gap:0; align-items:center}
+.hero h1,.hero h2{font-size:clamp(24px,2.6vw,36px); line-height:1.35; margin:0 0 18px; font-weight:800; letter-spacing:0}
+.hero h1 em,.hero h2 em{font-style:normal; color:var(--sky)}
+.hero p{margin:0; color:#c9d8e6; font-size:clamp(16px,1.25vw,19px); max-width:60ch}
+.stats{display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 22px}
+.stat{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 18px; min-width:132px}
+.stat b{display:block; font-size:26px; color:var(--sand); line-height:1.2}
+.stat span{font-size:13px; color:var(--muted)}
+.heroart{display:grid; place-items:center}
+.heroart svg{width:100%; max-width:340px; height:auto; opacity:.95}
+
+/* ---------- banner ---------- */
+.banner{position:relative; overflow:hidden; isolation:isolate; background:#061320; border-bottom:1px solid var(--line)}
+.banner-art{position:absolute; inset:0; width:100%; height:100%; display:block; z-index:0}
+.banner-art.mob{display:none}
+.banner-scrim{position:absolute; inset:0; z-index:1;
+  background:linear-gradient(to left,rgba(5,17,28,.95) 0%,rgba(5,17,28,.84) 32%,rgba(5,17,28,.38) 60%,rgba(5,17,28,0) 82%)}
+.banner-inner{position:relative; z-index:2; padding:70px 28px 74px; max-width:var(--max); margin:0 auto}
+.banner .eyebrow{display:inline-flex; align-items:center; gap:9px; margin:0 0 18px; padding:6px 15px; border-radius:999px;
+  font-size:13.5px; color:#d6e7f5; background:rgba(56,189,248,.10); border:1px solid rgba(56,189,248,.32)}
+.banner .eyebrow span[dir="ltr"]{white-space:nowrap}
+.banner .eyebrow::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--sand); box-shadow:0 0 0 4px rgba(245,181,68,.16)}
+.banner h1{margin:0 0 16px; font-size:clamp(38px,5.6vw,72px); line-height:1.12; font-weight:800; color:#fff; text-shadow:0 4px 40px rgba(0,0,0,.62)}
+.banner h1 em{font-style:normal; color:var(--sand)}
+.banner .sub{margin:0 0 26px; max-width:44ch; font-size:clamp(15px,1.3vw,19px); color:#dae8f4; line-height:1.85; text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.chans{display:flex; flex-wrap:wrap; gap:12px}
+.ch{display:flex; align-items:center; gap:12px; padding:11px 16px 11px 13px; border-radius:14px;
+  background:rgba(11,28,44,.74); border:1px solid rgba(120,170,205,.34);
+  transition:transform .16s ease, border-color .16s ease, background .16s ease}
+.ch:hover{transform:translateY(-2px); border-color:rgba(229,18,42,.6); background:rgba(16,38,58,.9)}
+.chi{display:grid; place-items:center; width:38px; height:38px; border-radius:10px; background:#e5122a; color:#fff; flex:0 0 auto; box-shadow:0 6px 16px rgba(229,18,42,.32)}
+.cht b{display:block; font-size:16px; line-height:1.35; color:#fff}
+.cht small{display:block; font-size:12px; color:#a9c2d6}
+.sameline{margin:20px 0 0; max-width:54ch; font-size:14.5px; color:#c6d8e8; line-height:1.85; text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.sameline b{color:var(--sand); font-weight:700}
+.sameline a{white-space:nowrap; unicode-bidi:isolate}
+
+/* ---------- sections ---------- */
+section.panel{padding:14px 0 60px}
+.sec-head{display:flex; align-items:baseline; gap:14px; margin:44px 0 20px}
+.sec-head h2{font-size:clamp(22px,2vw,30px); margin:0; font-weight:800}
+.sec-head .hint{color:var(--muted); font-size:14px}
+.sec-head::before{content:""; width:6px; height:26px; border-radius:4px; background:var(--sky); align-self:center}
+.sec-head.sand::before{background:var(--sand)}
+.lead{color:#c9d8e6; max-width:78ch; margin:0 0 8px}
+
+/* basics */
+.basics{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:18px 0 8px}
+.bcard{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:18px 20px}
+.bcard h3{margin:0 0 6px; font-size:18px; color:var(--sky)}
+.bcard p{margin:0; font-size:15px; color:#c2d2e2; line-height:1.8}
+.bnote{font-size:14px; color:var(--muted); margin:10px 0 0}
+
+/* video grids */
+.grid-long{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:22px}
+.grid-short{display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:16px}
+.vcard{
+  display:flex; flex-direction:column; gap:10px; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--r); overflow:hidden;
+  transition:transform .16s ease, border-color .16s ease;
+}
+.vcard:hover{transform:translateY(-3px); border-color:#2c4a68}
+.vcard .thumb{position:relative; display:block; background:#08131f; overflow:hidden}
+.grid-long .thumb{aspect-ratio:16/9}
+.grid-short .thumb{aspect-ratio:9/16}
+.vcard img{width:100%; height:100%; object-fit:cover}
+.dur{position:absolute; inset-inline-end:8px; bottom:8px; background:rgba(4,14,24,.86); color:#fff;
+  font-size:12px; padding:2px 7px; border-radius:6px; font-variant-numeric:tabular-nums}
+.vtitle{padding:0 12px 13px; font-size:15px; line-height:1.65; color:#dce8f3}
+.grid-short .vtitle{font-size:13px; line-height:1.55; padding:0 10px 11px}
+
+/* story reading card */
+.readcard{display:flex; gap:22px; align-items:center; background:linear-gradient(160deg,#14283c,#101f2f); border:1px solid #2a4763; border-radius:18px; padding:20px 22px; margin:16px 0 26px; transition:transform .16s ease, border-color .16s ease}
+.readcover{width:116px; height:auto; border-radius:7px; flex:0 0 auto; box-shadow:0 12px 26px rgba(0,0,0,.55), 0 0 0 1px rgba(201,150,63,.3)}
+.readbody{display:block; flex:1 1 auto; min-width:0}
+.readcard:hover{transform:translateY(-3px); border-color:#3d6a92; text-decoration:none}
+.readtag{display:inline-block; background:rgba(56,189,248,.14); color:var(--sky); font-size:12px; padding:3px 10px; border-radius:999px; margin-bottom:10px}
+.readtitle{display:block; font-size:24px; font-weight:800; color:var(--ink); margin-bottom:6px}
+.readdesc{display:block; color:#c2d2e2; font-size:15px; line-height:1.8}
+.readmeta{display:block; color:var(--muted); font-size:13px; margin-top:8px}
+.readgo{display:inline-block; margin-top:14px; color:var(--sky); font-weight:700; font-size:15px}
+
+/* games */
+.games{display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:22px}
+.game{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column}
+.game .top{display:flex; align-items:center; gap:14px; padding:18px 20px; background:linear-gradient(135deg,#14283c,#0e1e2e)}
+.game .top svg{flex:0 0 auto}
+.game h3{margin:0; font-size:19px}
+.game .top span{display:block; font-size:13px; color:var(--muted)}
+.game .body{padding:16px 20px 20px; display:flex; flex-direction:column; gap:14px; flex:1}
+.game p{margin:0; font-size:15px; color:#c2d2e2; line-height:1.8}
+.actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:auto}
+.btn{display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border-radius:12px;
+  border:1px solid var(--line); font-size:15px; font-weight:600; background:#122438; color:var(--ink)}
+.btn:hover{border-color:#31567a}
+.btn.primary{background:var(--sky); color:#04121d; border-color:var(--sky)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.soon{opacity:.6; cursor:not-allowed}
+.tag{display:inline-block; font-size:12px; padding:3px 9px; border-radius:999px; background:#1b2f44; color:var(--muted); margin-inline-start:8px; vertical-align:middle}
+.note{font-size:13px; color:var(--muted); margin:14px 0 0}
+
+/* contact */
+.contact{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px 32px; display:grid; grid-template-columns:1.4fr .6fr; gap:28px; align-items:center}
+.contact h2{margin:0 0 10px; font-size:24px}
+.contact p{margin:0; color:#c2d2e2}
+.contact .mailbtn{display:block; background:var(--sky); color:#04202f; font-weight:700; text-align:center; padding:16px 22px; border-radius:14px; font-size:16px; text-decoration:none}
+.contact .mailbtn:hover{filter:brightness(1.07)}
+.contact .mailnote{margin:10px 0 0; font-size:13px; color:var(--muted); text-align:center}
+
+footer.site{border-top:1px solid var(--line); margin-top:30px; padding:30px 0 44px; color:var(--muted); font-size:14px}
+footer.site .wrap{display:flex; flex-wrap:wrap; gap:28px; align-items:flex-start; justify-content:space-between}
+.footbrand{display:flex; flex-direction:column; gap:5px; max-width:58ch}
+.footbrand .footline{margin:12px 0 0; font-size:14px; color:#c6d8e8; line-height:1.85}
+.footbrand .footline b{color:var(--sand); font-weight:700}
+footer .chans{max-width:520px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr; gap:26px; padding-top:44px}
+  .heroart{display:none}
+  .basics{grid-template-columns:repeat(2,1fr)}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .bar{height:auto; flex-wrap:wrap; padding:12px 0; gap:10px}
+  nav.tabs{width:100%; margin:0; overflow-x:auto; padding-bottom:2px}
+  nav.tabs a{padding:8px 14px; font-size:14px}
+  .hero{padding:30px 0 18px}
+  .grid-long{grid-template-columns:1fr}
+  .grid-short{grid-template-columns:repeat(3,1fr); gap:10px}
+  .grid-short .vtitle{font-size:12px}
+  .basics{grid-template-columns:1fr}
+  .games{grid-template-columns:1fr}
+  .readcard{gap:14px; padding:16px}
+  .readcover{width:88px}
+  .readtitle{font-size:20px}
+  .readdesc{font-size:14px}
+  .stats{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+  .stat{min-width:0; padding:10px 6px; text-align:center}
+  .stat b{font-size:20px}
+  .stat span{font-size:11px; line-height:1.35; display:block}
+  .contact{padding:22px 18px}
+}
+@media (max-width:720px){
+  .banner-art.desk{display:none}
+  .banner-art.mob{display:block}
+  .banner-scrim{background:linear-gradient(to bottom,rgba(5,17,28,.95) 0%,rgba(5,17,28,.86) 42%,rgba(5,17,28,.48) 72%,rgba(5,17,28,.12) 100%)}
+  .banner-inner{padding:34px 16px 38px}
+  .banner h1{font-size:clamp(33px,10.5vw,44px); margin-bottom:12px}
+  .banner .sub{margin-bottom:18px; font-size:15px; line-height:1.8}
+  .banner .eyebrow{margin-bottom:14px; font-size:12.5px}
+  .chans{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+  .ch{padding:9px 10px; gap:9px}
+  .chi{width:30px; height:30px}
+  .cht b{font-size:13.5px; line-height:1.3}
+  .cht small{font-size:10.5px; line-height:1.3}
+  .sameline{margin-top:14px; font-size:13.5px; line-height:1.8}
+  footer.site .wrap{gap:18px}
+  footer .chans{width:100%}
+}
+
+/* ---------- AI images gallery ---------- */
+.gal{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:22px; margin:6px 0 10px}
+.gcard{background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; transition:transform .16s ease, border-color .16s ease}
+.gcard:hover{transform:translateY(-3px); border-color:#3d6a92}
+.gcard img{width:100%; aspect-ratio:4/3; object-fit:cover; background:#0b1a29}
+.gbody{padding:14px 18px 18px}
+.gcard h3{margin:0 0 5px; font-size:18px; font-weight:800; line-height:1.5}
+.gcap{margin:0; font-size:13px; color:var(--muted); line-height:1.7}
+.gempty{grid-column:1/-1; background:linear-gradient(160deg,#14283c,#101f2f); border:1px dashed #2a4763; border-radius:18px; padding:38px 26px; text-align:center}
+.gempty .gtag{display:inline-block; background:rgba(245,181,68,.14); color:var(--sand); font-size:12px; padding:4px 12px; border-radius:999px; margin-bottom:12px}
+.gempty h3{margin:0 0 8px; font-size:20px}
+.gempty p{margin:0 auto; max-width:56ch; color:#c2d2e2; font-size:15px; line-height:1.9}
+@media (max-width:720px){ .gal{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="ستالايت بالعربي — الصفحة الرئيسية">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0d2133"/>
+        <path d="M32 41a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" fill="#38bdf8"/>
+        <path d="M13 25a22 22 0 0 1 38 0" stroke="#f5b544" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M20 46h24" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      </svg>
+      <span>ستالايت بالعربي<small>الدش والستالايت ببساطة</small></span>
+    </a>
+    <nav class="tabs" aria-label="أقسام الموقع">
+      <a href="index.html#sat">الدش والستالايت</a>
+      <a href="index.html#ent">الترفيه</a>
+      <a href="images-ai.html" aria-selected="true" aria-current="page">صور AI</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="sec-head"><h2>صور AI</h2><span class="hint">صور معمولة بالذكاء الاصطناعي</span></div>
+    <p class="lead">هنا بتنزل الصور اللي معمولة بالـ AI: كل صورة بعنوانها، وتحتها سطر صغير بيقول الحكاية اللي وراها.</p>
+
+    <div class="gal">
+      <div class="gempty">
+        <span class="gtag">قريب</span>
+        <h3>الجاليري لسه فاضي</h3>
+        <p>أول ما الصور تيجي هتنزل هنا، كل واحدة في كارت لوحدها: الصورة، والعنوان، وسطر صغير تحتها.</p>
+      </div>
+    </div>
+
+    <p class="note">لو عندك صورة عايز تنزلها هنا، ابعت الصورة ومعاها العنوان والسطر اللي تحتها.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footbrand">
+      <span>ستالايت بالعربي — الدش والستالايت ببساطة</span>
+      <span>كل الفيديوهات على يوتيوب، والألعاب بتشتغل هنا في المتصفح</span>
+      <p class="footline">القناتين دول وصاحبهم واحد: <b>ستالايت بالعربي</b> و<b>حكاية فيها جن — قصص رعب مصرية</b>، ولكل واحدة موقعها. <a href="https://emad3452012-ai.github.io/hikayat-mawraa/">موقع الحكايات</a></p>
+    </div>
+    <div class="chans">
+    <a class="ch" href="https://www.youtube.com/@satellite-arabic?sub_confirmation=1" target="_blank" rel="noopener">
+      <span class="chi" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6.5l8.5 5.5L9 17.5z" fill="currentColor"/></svg></span>
+      <span class="cht"><b>ستالايت بالعربي</b><small>اشترك في القناة على يوتيوب</small></span>
+    </a>
+    <a class="ch" href="https://www.youtube.com/@hekayafihagn?sub_confirmation=1" target="_blank" rel="noopener">
+      <span class="chi" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6.5l8.5 5.5L9 17.5z" fill="currentColor"/></svg></span>
+      <span class="cht"><b>حكاية فيها جن — قصص رعب مصرية</b><small>اشترك في القناة على يوتيوب</small></span>
+    </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
